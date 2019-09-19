@@ -1,0 +1,33 @@
+language: objective-c
+
+os: osx
+
+osx_image: xcode9.4
+
+notifications:
+  slack: hypremium:bS3HjPT2HIXYqZEtD3mcnRYB#development-travis
+
+before_install:
+  - echo -e "machine github.com\n  login dennis@hypremium.com\n  password $CI_USER_PASSWORD" >> ~/.netrc
+
+script:
+  # - ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)" > /dev/null
+  - rvm install ruby-2.5.0
+  - cd hypremiumapp
+  - npm install
+  - nvm install v8.11.3
+  - npm install react-native-cli -g
+  - cd ios
+  - bundle install
+  - bundle exec fastlane bump
+  - cd ..
+  # - cp -f /Users/travis/build/HypremiumOfficial/hypremium_mobile_app/node_modules/react-native-camera/ios/RNCamera.xcodeproj/project.pbxproj /Users/travis/build/HypremiumOfficial/hypremium_mobile_app/project.pbxproj
+  - react-native bundle --entry-file='index.js' --bundle-output='./ios/hypremiumapp/main.jsbundle' --dev=false --platform='ios' --assets-dest='./ios/hypremiumapp'
+  - cd ios
+  #- fastlane match development --readonly
+  #- fastlane match appstore --readonly
+  - travis_wait 30 sleep 1800 &
+  - bundle exec fastlane ios beta
+
+branches:
+  only: travis-clean

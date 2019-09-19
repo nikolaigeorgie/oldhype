@@ -1,0 +1,27 @@
+.InfoTable {
+  color: #4a4a4a;
+  display: inline-block;
+  vertical-align: middle;
+
+  background-color: white;
+  border-radius: 0.25em;
+}
+
+.it-text {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.it-text p {
+  margin: 0;
+  padding: 0.5em 2em;
+  background-color: white;
+}
+
+.it-text > p:nth-child(odd) {
+  filter: brightness(95%);
+}
+
+#it-labels {
+  text-align: right;
+}

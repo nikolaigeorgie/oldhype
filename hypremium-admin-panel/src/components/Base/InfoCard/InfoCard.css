@@ -1,0 +1,24 @@
+.InfoCard {
+  display: inline-block;
+  border-radius: 0.5em;
+  background-color: white;
+  box-shadow: 0.5em 0.5em 1em #bbb;
+}
+
+.ic-header {
+  display: block;
+  border-top-left-radius: 0.5em;
+  border-top-right-radius: 0.5em;
+  border-bottom: 0.1em solid #cccccc;
+  padding: 0em 1em;
+}
+
+.ic-header > p {
+  display: inline-block;
+  color: #4a4a4a;
+  font-size: 1em;
+}
+
+.ic-content {
+  padding: 2em;
+}

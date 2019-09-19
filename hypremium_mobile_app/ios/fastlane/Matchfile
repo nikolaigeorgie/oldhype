@@ -1,0 +1,7 @@
+git_url 'https://github.com/HypremiumOfficial/hypremium-certificates.git'
+
+type 'appstore'
+shallow_clone 'false'
+
+app_identifier 'com.hypremium.hypremiumapp'
+username 'connor@hypremium.com'

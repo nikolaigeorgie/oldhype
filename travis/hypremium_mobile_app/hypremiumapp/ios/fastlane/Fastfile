@@ -1,0 +1,103 @@
+# Customise this file, documentation can be found here:
+# https://github.com/fastlane/fastlane/tree/master/fastlane/docs
+# All available actions: https://docs.fastlane.tools/actions
+# can also be listed using the `fastlane actions` command
+
+# Change the syntax highlighting to Ruby
+# All lines starting with a # are ignored when running `fastlane`
+
+# If you want to automatically update fastlane if a new version is available:
+# update_fastlane
+
+# This is the minimum version number required.
+# Update this, if you use features of a newer version
+fastlane_version '2.28.7'
+
+xcversion(version: '9.4.1')
+
+default_platform :ios
+
+platform :ios do
+  before_all do
+    # ENV['SLACK_URL'] = 'https://hooks.slack.com/services/...'
+  end
+
+  desc 'Runs all the tests'
+  lane :test do
+    scan
+  end
+
+  desc 'Bump the version number for TestFlight up 1'
+  lane :bump do
+    begin
+      ensure_git_status_clean(show_uncommitted_changes: true)
+    rescue
+      reset_git_repo(force: true)
+    end
+
+    build_number = increment_build_number
+    commit_version_bump(xcodeproj: 'hypremiumapp.xcodeproj',
+                        message: '[ci skip]')
+    add_git_tag(tag: build_number)
+    push_to_git_remote(
+      remote: 'origin', # optional, default: 'origin'
+      local_branch: 'HEAD', # optional, aliased by 'branch', default: 'master'
+      remote_branch: 'travis-clean', # optional, default is set to local_branch
+      force: true, # optional, default: false
+      tags: true # optional, default: true
+    )
+  end
+
+  desc 'Submit a new Beta Build to Apple TestFlight'
+  desc 'This will also make sure the profile is up to date'
+  lane :beta do
+
+    if is_ci?
+      setup_travis
+    end
+
+    disable_automatic_code_signing(path: 'hypremiumapp.xcodeproj',
+                                   team_id: '726XU5BWSY')
+
+    # Validate certificates
+    match(verbose: 'true',
+      readonly: 'true') # more information: https://codesigning.guide
+
+    update_project_provisioning(
+      xcodeproj: 'hypremiumapp.xcodeproj',
+      target_filter: 'hypremiumapp',
+      profile: ENV['sigh_com.hypremium.hypremiumapp_appstore_profile-path']
+    )
+
+    # Build the app with the staging scheme to use the staging API server
+    # gym(scheme: 'hypremiumapp Staging', project: 'hypremiumapp.xcodeproj')
+    # gym(method: 'development', scheme: 'hypremiumapp')
+
+    gym(
+      workspace: 'hypremiumapp.xcworkspace',
+      scheme: 'hypremiumapp',
+      export_method: 'app-store',
+      output_directory: './build/',
+      suppress_xcode_output: false,
+
+      export_options: {
+        method: 'app-store',
+        provisioningProfiles: {
+          'com.hypremium.hypremiumapp' => 'match AppStore com.hypremium.hypremiumapp'
+        }
+      },
+      codesigning_identity: 'iPhone Distribution: C-Tech Enterprise, INC. (726XU5BWSY)'
+    )
+
+    pilot
+  end
+
+  desc 'Deploy a new version to the App Store'
+  lane :release do
+    # match(type: 'appstore')
+    # snapshot
+    gym(scheme: 'hypremiumapp', project: 'hypremiumapp.xcodeproj')
+    deliver(force: true)
+    # frameit
+  end
+end

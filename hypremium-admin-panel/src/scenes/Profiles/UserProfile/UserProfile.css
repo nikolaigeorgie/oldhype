@@ -1,0 +1,31 @@
+.UserProfile > * {
+  margin-bottom: 2em;
+}
+
+#up-user-info .ic-content > img {
+  display: inline-block;
+  height: 12em;
+  width: 12em;
+  border-radius: 0.25em;
+}
+
+#up-user-info {
+  min-width: 41.5em;
+  margin-right: 2em;
+}
+
+#up-user-info-table {
+  margin-left: 2em;
+}
+
+#up-sizes {
+  vertical-align: top;
+}
+
+#up-fav-products, #up-orders {
+  display: block;
+}
+
+#up-fav-products .ic-content, #up-orders .ic-content {
+  padding: 2em 0;
+}

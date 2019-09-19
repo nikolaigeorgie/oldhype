@@ -1,0 +1,15 @@
+.drop-down-header {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 100%;
+  border-radius: 0.25em;
+  height: 38.1px;
+  z-index: 99999;
+  background: #532bd1;
+  color: white;
+}
+
+.drop-down-header > p {
+  margin: 0;
+}

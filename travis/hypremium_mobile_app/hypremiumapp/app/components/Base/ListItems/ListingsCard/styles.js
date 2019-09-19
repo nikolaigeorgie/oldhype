@@ -1,0 +1,132 @@
+import { StyleSheet } from 'react-native';
+import { Colors, Scaled, Fonts } from '../../../../themes';
+
+export default StyleSheet.create({
+  containerView: {
+    zIndex: 0,
+    height: Scaled.screen.width * 0.35,
+    width: '100%',
+    shadowColor: '#aaa',
+    shadowOffset: { width: 0, height: 1 },
+    shadowOpacity: 0.8,
+    shadowRadius: 2,
+    elevation: 1,
+    marginBottom: Scaled.screen.width * 0.055,
+    borderRadius: Scaled.screen.width * 0.03,
+    backgroundColor: 'white',
+  },
+  cardTouchableContainer: {
+    flex: 1,
+  },
+  itemsContainer: {
+    flexDirection: 'row',
+    flex: 1,
+    justifyContent: 'center',
+  },
+  imageContainer: {
+    flex: 1,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  image: {
+    height: Scaled.screen.width * 0.2,
+    width: Scaled.screen.width * 0.2,
+  },
+  detailsContainer: {
+    alignItems: 'flex-start',
+    justifyContent: 'flex-start',
+    flex: 2,
+    paddingVertical: Scaled.screen.width * 0.03,
+  },
+  smallTextContainer: {
+    flexDirection: 'column',
+    justifyContent: 'space-between',
+  },
+  itemTitle: {
+    fontFamily: Fonts.type.heavy,
+    fontSize: Scaled.fontSize.h10,
+    width: Scaled.screen.width * 0.43,
+  },
+  sizeText: {
+    marginTop: Scaled.screen.width * 0.03,
+    fontSize: Scaled.fontSize.h12,
+    fontFamily: Fonts.type.medium,
+  },
+  priceText: {
+    position: 'absolute',
+    bottom: Scaled.screen.width * 0.06,
+    right: Scaled.screen.width * 0.041,
+    fontFamily: Fonts.type.light,
+    fontSize: Scaled.fontSize.h10,
+  },
+  eyeIcon: {
+    height: Scaled.screen.width * 0.04,
+    width: Scaled.screen.width * 0.04,
+  },
+  viewCount: {
+    position: 'absolute',
+    justifyContent: 'center',
+    flexDirection: 'row',
+    top: Scaled.screen.width * 0.041,
+    right: Scaled.screen.width * 0.041,
+  },
+  itemState: {
+    position: 'absolute',
+    fontFamily: Fonts.type.heavy,
+    fontSize: Scaled.fontSize.h12,
+    bottom: Scaled.screen.width * 0.06,
+  },
+  viewCountText: {
+    fontFamily: Fonts.type.heavy,
+    fontSize: Scaled.fontSize.h12,
+  },
+  confirmationOverlay: {
+    zIndex: 4,
+    position: 'absolute',
+    top: 0,
+    left: 0,
+    right: 0,
+    bottom: 0,
+    borderRadius: 10,
+    backgroundColor: 'rgba(0, 0, 0, 0.4)',
+  },
+  confirmationOverlayBlur: {
+    zIndex: 2,
+    position: 'absolute',
+    top: 0,
+    left: -10,
+    right: 0,
+    bottom: 0,
+    borderRadius: 10,
+  },
+  confirmationOverlayText: {
+    zIndex: 3,
+    color: Colors.white,
+    fontFamily: Fonts.type.base,
+    fontWeight: '700',
+    fontSize: 14,
+    position: 'absolute',
+    top: 34,
+    right: 40,
+  },
+  remainingTime: {
+    zIndex: 3,
+    position: 'absolute',
+    bottom: 20,
+    right: 20,
+    flexDirection: 'row',
+    justifyContent: 'center',
+  },
+  remainingTimeText: {
+    color: Colors.white,
+    fontFamily: Fonts.type.base,
+    fontSize: 40,
+  },
+  clockIcon: {
+    tintColor: Colors.white,
+    height: 35,
+    width: 35,
+    marginTop: 8,
+    marginHorizontal: 10,
+  },
+});

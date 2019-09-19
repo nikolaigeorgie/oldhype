@@ -1,0 +1,68 @@
+.SellerProfile > .InfoCard {
+  margin-bottom: 2em;
+}
+
+#sp-seller-container {
+  display: inline-block;
+  margin-right: 2em;
+}
+
+#sp-seller-info {
+  display: block;
+  vertical-align: top;
+  min-width: 40em;
+  margin-bottom: 2em;
+}
+
+.SellerProfile img {
+  display: inline-block;
+  height: 12em;
+  width: 12em;
+  border-radius: 0.25em;
+}
+
+#sp-seller-info-table {
+  margin-left: 2em;
+}
+
+#sp-seller-info-table a {
+  color: #4a4a4a;
+}
+
+#sp-stats-container {
+  display: inline-block;
+  vertical-align: top;
+}
+
+#sp-stats {
+  display: block;
+  margin: 0 0 2em 0;
+  vertical-align: top;
+  min-width: 22.5em;
+}
+
+#sp-alert {
+  display: block;
+  width: 22.5em;
+  color: #4a4a4a;
+  vertical-align: top;
+  margin: 0 0 2em 0;
+  text-align: center;
+}
+
+#sp-alert > .ic-header {
+  text-align: left;
+}
+
+#sp-ar-button {
+  display: block;
+  margin-top: 1em;
+}
+
+#sp-listings {
+  width: 100%;
+}
+
+#sp-listings .ic-content {
+  padding: 2em 0;
+}

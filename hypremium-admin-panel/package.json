@@ -1,0 +1,43 @@
+{
+  "name": "hypremium-admin-panel",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@material/textfield": "^0.36.0",
+    "aws-amplify": "^0.2.14",
+    "aws-amplify-react": "0.1.44",
+    "create-react-class": "^15.6.3",
+    "graphql": "^0.13.2",
+    "moment": "^2.22.2",
+    "qs": "^6.5.1",
+    "react": "^16.2.0",
+    "react-beautiful-dnd": "^10.0.2",
+    "react-data-grid": "^3.0.11",
+    "react-dom": "^16.2.0",
+    "react-dropdown": "^1.6.3",
+    "react-icons": "^2.2.7",
+    "react-icons-kit": "^1.2.1",
+    "react-lottie": "^1.1.0",
+    "react-modal": "^3.3.2",
+    "react-paginate": "^5.2.2",
+    "react-redux": "^5.0.7",
+    "react-router-dom": "^4.2.2",
+    "react-scripts": "1.1.1",
+    "react-sweet-progress": "^1.1.2",
+    "redux": "^3.7.2",
+    "redux-devtools-extension": "^2.13.5",
+    "redux-persist": "^5.9.1"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test --env=jsdom",
+    "eject": "react-scripts eject"
+  },
+  "devDependencies": {
+    "eslint": "^4.19.1",
+    "eslint-plugin-flowtype": "^2.46.1",
+    "eslint-plugin-jsx-a11y": "^6.0.3",
+    "eslint-plugin-react": "^7.7.0"
+  }
+}

@@ -1,0 +1,25 @@
+.Sidebar {
+  height: 100%;
+  width: 15em;
+  background: linear-gradient(#532bd1, #2e2066);
+  overflow: hidden;
+}
+
+.SidebarFooter {
+  position: fixed;
+  bottom: 0;
+}
+
+.sb-no-select {
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  -khtml-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+#sb-buttons {
+  height: 55%;
+  overflow-y: scroll;
+}

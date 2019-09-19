@@ -1,0 +1,26 @@
+.SignInHeader {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#sih-logo {
+  width: 14em;
+  background-color: transparent;
+  color: transparent;
+  
+}
+
+#sih-text-logo {
+  width: 15em;
+  margin-top: 2em;
+}
+
+#sih-text {
+  margin-top: 1.5em;
+
+  font-family: Avenir-Medium;
+  font-size: 1em;
+  color: #fff;
+  letter-spacing: -0.09;
+}

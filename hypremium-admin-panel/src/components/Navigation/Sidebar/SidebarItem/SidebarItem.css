@@ -1,0 +1,42 @@
+.SidebarItem {
+  cursor: pointer;
+  background-color: transparent;
+  padding: 0.1em 2em;
+}
+
+.SidebarItem:hover {
+  background-color: #5a43bc;
+}
+
+.SidebarItem:active {
+  background-color: #3b2a80;
+}
+
+.si-folder {
+  background-color: #3b2a80;
+  padding-left: 3em;
+}
+
+.si-folder:hover {
+  background-color: #5a43bc;
+}
+
+.si-folder:active {
+  background-color: #3b2a80;
+}
+
+.si-active {
+  border-left: 0.15em solid white;
+  background-color: #5a43bc;
+}
+
+.si-text {
+  font-size: 0.9em;
+  color: #DDDDDD;
+}
+
+.si-icon {
+  position: relative;
+  top: -0.1em;
+  margin-right: 1em;
+}

@@ -1,0 +1,58 @@
+#ss-search {
+  display: inline-block;
+  margin-bottom: 2em;
+  min-width: 46em;
+}
+
+#ss-search-bar > * {
+  display: inline-block;
+}
+
+#ss-filters {
+  display: block;
+  margin-top: 1em;
+  flex-direction: row;
+}
+
+#ss-filters > * {
+  display: inline-block;
+}
+
+#ss-filters > *:first-child {
+  margin-right: 1em;
+}
+
+#ss-search .ic-content > div {
+  display: block;
+}
+
+#ss-search-field input {
+  width: 30em;
+}
+
+#ss-search-button {
+  width: 7em;
+  margin-left: 1em;
+}
+
+#ss-seller-table {
+  display: block;
+  min-width: 60em;
+}
+
+#ss-seller-table .ic-content {
+  padding: 2em 0;
+}
+
+#ss-paginator-1, #ss-paginator-2 {
+  text-align: right;
+  margin-right: 2em;
+}
+
+#ss-paginator-1 {
+  margin-bottom: 1em;
+}
+
+#ss-paginator-2 {
+  margin-top: 1em;
+}

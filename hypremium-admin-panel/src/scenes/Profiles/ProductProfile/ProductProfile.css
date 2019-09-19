@@ -1,0 +1,73 @@
+.ProductProfile > * {
+  display: flex;
+  flex-direction: column;
+  vertical-align: top;
+}
+
+.ProductProfile .InfoCard {
+  margin-bottom: 2em;
+}
+
+#pp-product-info {
+  min-width: 51em;
+  margin-right: 2em;
+}
+
+#pp-photo {
+  display: inline-block;
+  vertical-align: middle;
+  text-align: center;
+}
+
+#pp-photo span {
+  margin-top: 0.25em;
+}
+
+.ProductProfile img {
+  display: block;
+  height: 18em;
+  width: 18em;
+  border-radius: 0.25em;
+  object-fit: cover;
+}
+
+#pp-product-info-table {
+  vertical-align: middle;
+  margin-left: 2em;
+}
+
+#pp-alert {
+  display: inline-block;
+  width: 22.5em;
+  color: #4a4a4a;
+  vertical-align: top;
+  margin: 0 0 2em 0;
+  text-align: center;
+}
+
+#pp-ar-button {
+  display: block;
+  margin-top: 1em;
+}
+
+#pp-stats {
+  vertical-align: top;
+  min-width: 20em;
+  margin-right: 2em;
+}
+
+#pp-other {
+  margin-bottom: 2em;
+}
+
+#pp-listings {
+  width: 100%;
+}
+
+#pp-listings .ic-content {
+  padding: 2em 0;
+}
+
+.edit-product-detail {
+  display: flex;
+}

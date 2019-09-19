@@ -1,0 +1,24 @@
+.order-profile {
+  background-color: white;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: 420px;
+  -moz-border-radius: 10px;
+  -webkit-border-radius: 10px;
+  border-radius: 10px; /* future proofing */
+  -khtml-border-radius: 10px; /* for old Konqueror browsers */
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.05), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  color: #4a4a4a;
+}
+
+.order-shipment-info {
+  display: flex;
+  background-color: 'red',
+}
+
+@media only screen and (max-width: 768px) {
+  .order-profile {
+    height: 30%;
+  }
+}

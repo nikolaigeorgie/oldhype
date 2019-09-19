@@ -1,0 +1,16 @@
+.InputTextFieldDark {
+  color: #4a4a4a;
+}
+
+.InputTextFieldDark > input {
+  background-color: white;
+  border: 0.05em solid #bbb;
+  border-radius: 0.25em;
+  padding: 0.5em 1em;
+}
+
+.InputTextFieldDark > p {
+  font-size: 0.8em;
+  padding-left: 0.25em;
+  margin: 0 0 0.5em 0;
+}

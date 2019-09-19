@@ -1,0 +1,18 @@
+.ShipmentTable img {
+  height: 6em;
+  width: 6em;
+  object-fit: contain;
+}
+
+.ShipmentTable .react-grid-Canvas {
+  height: 480px !important;
+}
+
+.ShipmentTable .react-grid-Row > .react-grid-Cell:nth-child(2) {
+  background-color: white !important;
+  text-align: center;
+}
+
+.ShipmentTable .react-grid-Container {
+  width: 100% !important;
+}

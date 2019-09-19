@@ -1,0 +1,28 @@
+.SidebarHeader {
+  padding: 3em 2em;
+  text-align: center;
+}
+
+.SidebarHeader img {
+  width: 8em;
+}
+
+.SidebarHeader > img:first-of-type {
+  margin-bottom: 1em;
+}
+
+.SidebarHeader > p {
+  margin: 0;
+}
+
+#sh-title {
+  color: #dddddd;
+  font-size: 2em;
+  font-weight: bold;
+}
+
+#sh-header {
+  font-size: 0.75em;
+  color: #dddddd;
+  font-weight: 400;
+}

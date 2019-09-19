@@ -1,0 +1,15 @@
+.UnauthorizedUserPopUp {
+  text-align: center;
+  margin-top: 10em;
+}
+
+.UnauthorizedUserPopUp > .InfoCard {
+  background-color: white;
+}
+
+#uup-button {
+  display: block;
+  margin: auto;
+  margin-top: 1em;
+  padding: 0.5em 1em;
+}

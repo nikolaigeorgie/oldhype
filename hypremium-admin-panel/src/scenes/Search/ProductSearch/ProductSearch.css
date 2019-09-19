@@ -1,0 +1,76 @@
+.ProducSearch {
+  display: flex;
+  flex-direction: colcolumn;
+  width: 100%;
+}
+#ps-search {
+  display: inline-block;
+  margin-bottom: 2em;
+  width: 100%;
+}
+
+#ps-search .ic-content > div {
+  display: block;
+}
+
+#ps-search-bar > * {
+  display: inline-block;
+}
+
+#ps-search-field input {
+  width: 30em;
+}
+
+#ps-search-button {
+  width: 7em;
+  margin-left: 1em;
+}
+
+#ps-filters {
+  display: block;
+  margin-top: 1em;
+}
+
+#ps-filters > * {
+  display: inline-block;
+}
+
+#ps-filters > *:first-child {
+  margin-right: 1em;
+}
+
+#ps-product-table {
+  width: 100%;
+  margin-bottom: 2em;
+}
+
+#ps-product-table .ic-content {
+  padding: 2em 0;
+}
+
+#ps-paginator-1,
+#ps-paginator-2 {
+  text-align: right;
+  margin-right: 2em;
+}
+
+#ps-paginator-1 {
+  margin-bottom: 1em;
+}
+
+#ps-paginator-2 {
+  margin-top: 1em;
+}
+
+#psm-button-container {
+  margin: 2em 0 0 0;
+  text-align: right;
+}
+
+#psm-button-container > .DarkButton {
+  width: 6em;
+}
+
+#psm-cancel-button {
+  margin-right: 1em;
+}

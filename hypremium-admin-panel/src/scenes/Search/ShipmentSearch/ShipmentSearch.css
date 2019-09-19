@@ -1,0 +1,28 @@
+#sps-search {
+  display: inline-block;
+  margin-bottom: 2em;
+  width: 100%;
+}
+
+#sps-search .ic-content > * {
+  display: inline-block;
+}
+
+#sps-search-field input {
+  width: 30em;
+}
+
+#sps-search-button {
+  width: 7em;
+  margin-left: 1em;
+}
+
+#sps-brand-table {
+  display: block;
+  width: 100%;
+}
+
+#sps-brand-table .ic-content {
+  padding: 2em 0;
+  width: 100%;
+}

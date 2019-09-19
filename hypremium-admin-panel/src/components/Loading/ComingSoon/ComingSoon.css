@@ -1,0 +1,8 @@
+.ComingSoon {
+  display: block;
+}
+
+.ComingSoon > .InfoCard {
+  background-color: white;
+  text-align: center;
+}

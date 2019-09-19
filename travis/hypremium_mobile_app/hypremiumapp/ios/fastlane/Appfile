@@ -1,0 +1,8 @@
+app_identifier("com.hypremium.hypremiumapp") # The bundle identifier of your app
+apple_id("connor@hypremium.com") # Your Apple email address
+
+itc_team_id("118652694") # iTunes Connect Team ID
+team_id("726XU5BWSY") # Developer Portal Team ID
+
+# For more information about the Appfile, see:
+#     https://docs.fastlane.tools/advanced/#appfile

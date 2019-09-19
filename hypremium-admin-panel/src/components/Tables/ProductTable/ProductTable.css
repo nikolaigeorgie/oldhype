@@ -1,0 +1,14 @@
+.ProductTable img {
+  height: 6em;
+  width: 6em;
+  object-fit: cover;
+}
+
+.ProductTable .react-grid-Row > .react-grid-Cell:nth-child(2) {
+  background-color: white !important;
+  text-align: center;
+}
+
+.ProductTable .react-grid-Container {
+  width: 100% !important;
+}

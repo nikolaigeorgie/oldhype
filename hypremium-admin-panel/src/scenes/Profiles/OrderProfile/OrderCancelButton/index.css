@@ -1,0 +1,10 @@
+.cancel-order-button {
+  background-color: red;
+  color: white;
+  border-radius: 5px;
+  height: 35px;
+}
+
+.cancel-order-wrapper {
+  height: 50px;
+}

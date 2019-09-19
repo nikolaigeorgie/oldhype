@@ -1,0 +1,40 @@
+#us-search {
+  display: inline-block;
+  margin-bottom: 2em;
+  min-width: 46em;
+}
+
+#us-search .ic-content > * {
+  display: inline-block;
+}
+
+#us-search-field input {
+  width: 30em;
+}
+
+#us-search-button {
+  width: 7em;
+  margin-left: 1em;
+}
+
+#us-user-table {
+  display: block;
+  min-width: 60em;
+}
+
+#us-user-table .ic-content {
+  padding: 2em 0;
+}
+
+#us-paginator-1, #us-paginator-2 {
+  text-align: right;
+  margin-right: 2em;
+}
+
+#us-paginator-1 {
+  margin-bottom: 1em;
+}
+
+#us-paginator-2 {
+  margin-top: 1em;
+}

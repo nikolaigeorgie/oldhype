@@ -1,0 +1,47 @@
+.BrandProfile > * {
+  display: inline-block;
+  vertical-align: top;
+  margin-bottom: 2em;
+}
+
+#bp-brand-info {
+  vertical-align: top;
+  min-width: 45em;
+  margin: 0 2em 0 0;
+}
+
+#bp-brand-info-table {
+  display: inline-block;
+  margin-left: 2em;
+}
+
+#bp-brand-info img {
+  display: inline-block;
+  height: 12em;
+  width: 12em;
+  border-radius: 0.25em;
+  object-fit: contain;
+  background-color: white;
+}
+
+#bp-products {
+  margin-top: 2em;
+  width: 100%;
+}
+
+#bp-products .ic-content {
+  padding: 2em 0;
+}
+
+#bp-paginator-1, #bp-paginator-2 {
+  text-align: right;
+  margin-right: 2em;
+}
+
+#bp-paginator-1 {
+  margin-bottom: 1em;
+}
+
+#bp-paginator-2 {
+  margin-top: 1em;
+}

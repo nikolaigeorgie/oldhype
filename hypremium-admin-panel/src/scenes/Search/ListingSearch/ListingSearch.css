@@ -1,0 +1,54 @@
+#ls-search {
+  display: inline-block;
+  margin-bottom: 2em;
+  min-width: 46em;
+}
+
+#ls-search-bar > * {
+  display: inline-block;
+}
+
+#ls-filters {
+  display: block;
+  margin-top: 1em;
+}
+
+#ls-search .ic-content > div {
+  display: block;
+}
+
+#ls-search-field input {
+  width: 30em;
+}
+
+#ls-search-button {
+  width: 7em;
+  margin-left: 1em;
+}
+
+#ls-listing-table {
+  width: 100%;
+}
+
+#ls-listing-table .ic-content {
+  padding: 2em 0;
+}
+
+#ls-paginator-1,
+#ls-paginator-2 {
+  text-align: right;
+  margin-right: 2em;
+}
+
+#ls-paginator-1 {
+  margin-bottom: 1em;
+}
+
+#ls-paginator-2 {
+  margin-top: 1em;
+}
+
+.ListingSearch {
+  display: flex;
+  flex-direction: column;
+}

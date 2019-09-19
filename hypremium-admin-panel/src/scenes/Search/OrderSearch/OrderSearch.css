@@ -1,0 +1,50 @@
+#os-search {
+  display: inline-block;
+  margin-bottom: 2em;
+  width: 100%;
+}
+
+#os-search-bar > * {
+  display: inline-block;
+}
+
+#os-filters {
+  display: block;
+  margin-top: 1em;
+}
+
+#os-search .ic-content > div {
+  display: block;
+}
+
+#os-search-field input {
+  width: 30em;
+}
+
+#os-search-button {
+  width: 7em;
+  margin-left: 1em;
+}
+
+#os-order-table {
+  display: block;
+  width: 100%;
+}
+
+#os-order-table .ic-content {
+  padding: 2em 0;
+}
+
+#os-paginator-1,
+#os-paginator-2 {
+  text-align: right;
+  margin-right: 2em;
+}
+
+#os-paginator-1 {
+  margin-bottom: 1em;
+}
+
+#os-paginator-2 {
+  margin-top: 1em;
+}

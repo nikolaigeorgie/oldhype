@@ -1,0 +1,75 @@
+.react-grid-Cell:focus {
+   outline: none !important;
+}
+
+.react-grid-Row > .react-grid-Cell:first-child {
+  padding-left: 1em !important;
+}
+
+.react-grid-HeaderRow .react-grid-HeaderCell:first-of-type {
+  padding-left: 1em !important;
+}
+
+.react-grid-Row:hover {
+   cursor: pointer !important;
+}
+
+.react-grid-Cell {
+  -webkit-touch-callout: none !important;
+  -webkit-user-select: none !important;
+  -khtml-user-select: none !important;
+  -moz-user-select: none !important;
+  -ms-user-select: none !important;
+  user-select: none !important;
+  color: #4a4a4a !important;
+  border: none !important;
+  border-bottom: 0.1em solid #bbbbbb !important;
+}
+
+.react-grid-Header, .react-grid-HeaderRow, .react-grid-HeaderRow > div, .react-grid-HeaderCell {
+  height: 2.75em !important;
+}
+
+.react-grid-Viewport {
+  top: 2.75em !important;
+}
+
+.react-grid-Grid {
+  border: none !important;
+}
+
+.react-grid-Main {
+  outline: none !important;
+}
+
+.react-grid-Canvas {
+  background-color: white !important;
+}
+
+.react-grid-HeaderCell {
+  background-color: white !important;
+  border: none !important;
+  border-top: 0.1em solid #bbbbbb !important;
+  border-bottom: 0.1em solid #bbbbbb !important;
+  color: #4a4a4a !important;
+}
+
+.react-grid-HeaderRow .react-grid-HeaderCell:nth-child(even) {
+  filter: brightness(110%) !important;
+}
+
+.react-grid-HeaderRow {
+  background-color: white !important;
+}
+
+.react-grid-Row > .react-grid-Cell {
+  background-color: white !important;
+}
+
+.react-grid-Row:hover > .react-grid-Cell {
+  filter: brightness(95%) !important;
+}
+
+.react-grid-Row:active > .react-grid-Cell {
+  filter: brightness(98%) !important;
+}

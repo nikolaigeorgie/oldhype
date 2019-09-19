@@ -1,0 +1,24 @@
+PODS:
+  - QBImagePickerController (3.4.0)
+  - RSKImageCropper (2.0.1)
+  - Stripe (11.2.0)
+
+DEPENDENCIES:
+  - QBImagePickerController
+  - RSKImageCropper
+  - Stripe (~> 11.2.0)
+
+SPEC REPOS:
+  https://github.com/CocoaPods/Specs.git:
+    - QBImagePickerController
+    - RSKImageCropper
+    - Stripe
+
+SPEC CHECKSUMS:
+  QBImagePickerController: d54cf93db6decf26baf6ed3472f336ef35cae022
+  RSKImageCropper: 50d5a3e4160f0309b14d75b89d5ae2f496d56e0d
+  Stripe: 898f83a95d72180c6eb4acd65b2ae6158fc6a8bd
+
+PODFILE CHECKSUM: 46f894e69dda62e96db5d57f5d062e63940a9867
+
+COCOAPODS: 1.5.0

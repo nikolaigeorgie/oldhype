@@ -1,0 +1,27 @@
+#bs-search {
+  display: inline-block;
+  margin-bottom: 2em;
+  width: 100%;
+}
+
+#bs-search .ic-content > * {
+  display: inline-block;
+}
+
+#bs-search-field input {
+  width: 30em;
+}
+
+#bs-search-button {
+  width: 7em;
+  margin-left: 1em;
+}
+
+#bs-brand-table {
+  display: block;
+  width: 100%;
+}
+
+#bs-brand-table .ic-content {
+  padding: 2em 0;
+}

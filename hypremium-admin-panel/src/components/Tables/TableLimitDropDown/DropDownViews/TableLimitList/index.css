@@ -1,0 +1,40 @@
+.table-limit-list {
+  position: absolute;
+  z-index: 99998;
+  margin: 0;
+  margin-top: 36px;
+  list-style-type: none;
+  padding: 0;
+  width: 140px;
+  background-color: white;
+  border-width: 5px;
+  border-top-width: 0;
+}
+
+#border-bug li {
+  border: 0;
+  border-left: thin solid #bbb;
+  border-right: thin solid #bbb;
+  border-bottom: thin solid #bbb;
+}
+
+.table-limit-list > li {
+  width: 100%;
+  text-align: left;
+  height: 35px;
+  display: flex;
+  align-items: center;
+}
+
+.table-limit-list > li:hover {
+  background-color: #bbb;
+}
+
+.table-limit-list > li > p {
+  margin: 0;
+  margin-left: 5px;
+}
+
+.selected-size {
+  background-color: #bbb;
+}

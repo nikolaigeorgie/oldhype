@@ -1,0 +1,56 @@
+.SignIn {
+  text-align: center;
+  background-color: #000;
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+}
+
+#backgroundVideo {
+  object-fit: scale-down;
+}
+
+.mainContainer {
+  padding-top: 13em;
+  position: absolute;
+  top: 0;
+  width: 100%;
+}
+
+.sni-form > * { 
+  display: block;
+}
+
+.sni-form {
+  padding-top: 5em;
+  display: inline-block;
+  align-content: center;
+}
+
+.SignIn .InputTextFieldLight {
+  margin: 2em 0;
+  width: 16em;
+}
+
+.SignIn .InputTextFieldLight:first-of-type {
+  margin-top: 0;
+}
+
+#sni-submit {
+  margin-top: 4em;
+  margin-left: 3.2em;
+}
+
+.loader-container {
+  position: relative;
+}
+
+.lottie-loader {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0.3em;
+}

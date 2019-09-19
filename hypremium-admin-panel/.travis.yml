@@ -1,0 +1,35 @@
+before_deploy:
+  - 'curl "https://s3.amazonaws.com/aws-cli/awscli-bundle.zip" -o "awscli-bundle.zip"'
+  - 'unzip awscli-bundle.zip'
+  - './awscli-bundle/install -b ~/bin/aws'
+  - 'export PATH=~/bin:$PATH'
+
+deploy:
+  provider: s3
+  access_key_id: $AWS_ACCESS_KEY_ID
+  secret_access_key: $AWS_SECRET_ACCESS_KEY
+  bucket: "hypremium-panel-staging"
+  region: us-west-2
+  local_dir: build
+  skip_cleanup: true
+  on:
+    all_branches: true
+
+before_install:
+  - bash aws_credential_setup.sh
+
+script:
+  - npm install
+  - npm run build
+
+after_deploy:
+  - aws configure set preview.cloudfront true
+  - aws cloudfront create-invalidation --distribution-id $CLOUDFRONT_PRODUCTION_DISTRIBUTION_ID_STAGING --paths "/*"
+
+branches:
+  only:
+    - master
+    - production-deployments
+
+notifications:
+  slack: hypremium:bS3HjPT2HIXYqZEtD3mcnRYB#development-travis

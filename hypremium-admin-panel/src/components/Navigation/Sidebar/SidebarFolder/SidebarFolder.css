@@ -1,0 +1,22 @@
+.SidebarFolder {
+  cursor: pointer;
+  position: relative;
+}
+
+.SidebarFolder > .SidebarItem {
+  background-color: transparent;
+  padding: 0;
+}
+
+.sf-open {
+  background-color: #3b2a80;
+  border-bottom: 0.08em solid #5a43bc;
+  border-top: 0.08em solid #5a43bc;
+}
+
+.sf-icon {
+  color: #DDDDDD;
+  position: absolute;
+  top: 1em;
+  right: 1em;
+}

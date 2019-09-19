@@ -1,0 +1,21 @@
+.Topbar {
+  width: 100%;
+  background-color: #162030;
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  -khtml-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  height: 1.5em;
+  text-align: center;
+}
+
+#tb-logo {
+  position: absolute;
+  top: 0.425em;
+  bottom: 0.325em;
+  font-size: 0.75em;
+  font-weight: bold;
+  color: white;
+}

@@ -1,0 +1,16 @@
+.DDMenu {
+  display: block;
+  color: #4a4a4a;
+}
+
+.DDMenu > p {
+  font-size: 0.8em;
+  padding-left: 0.25em;
+  margin: 0 0 0.5em 0;
+}
+
+.ddm-input {
+  background-color: white;
+  border: 0.05em solid #bbbbbb;
+  font-size: 1em;
+}

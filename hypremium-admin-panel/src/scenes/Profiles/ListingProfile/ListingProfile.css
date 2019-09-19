@@ -1,0 +1,77 @@
+/* Listing Profile */
+.ListingProfile > * {
+  display: block;
+  vertical-align: top;
+}
+
+.ListingProfile > div > * {
+  margin-bottom: 2em;
+}
+
+#lp-listing-info {
+  vertical-align: top;
+  min-width: 56em;
+  margin: 0 2em 2em 0;
+}
+
+#lp-listing-info-table {
+  display: inline-block;
+  margin-left: 2em;
+}
+
+#lp-listing-info-table a {
+  color: #4a4a4a;
+}
+
+.ListingProfile img {
+  display: inline-block;
+  height: 18em;
+  width: 18em;
+  border-radius: 0.25em;
+  object-fit: cover;
+}
+
+#lp-links {
+  display: inline-block;
+  min-width: 20em;
+  margin-right: 2em;
+}
+
+#lp-stats {
+  vertical-align: top;
+  min-width: 30em;
+  margin-right: 2em;
+}
+
+#lp-alert {
+  display: inline-block;
+  width: 22.5em;
+  color: #4a4a4a;
+  vertical-align: top;
+  text-align: center;
+}
+
+#lp-ar-button {
+  display: block;
+  margin-top: 1em;
+}
+
+#lp-photos {
+  min-width: 16em;
+  max-width: 44em;
+}
+
+#lp-photos > .ic-content {
+  padding: 2em 2em 0 0;
+}
+
+#lp-photos img {
+  display: inline-block;
+  height: 12em;
+  width: 12em;
+  margin: 0 0 2em 2em;
+}
+
+#lp-photos img:last-of-type {
+  margin-right: 0;
+}

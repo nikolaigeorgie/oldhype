@@ -1,0 +1,23 @@
+{
+  "development": {
+    "apiServer": "http://localhost:3000",
+    "stripeKey": "sk_test_IMoy4KJDiXERdYFL5GHtPMV4",
+    "merchantId": "merchant.com.hypremium",
+    "publishableKey": "pk_test_49AyuPfcYMmPpymIhiPuhPSX",
+    "codePushKey": ""
+  },
+  "staging": {
+    "apiServer": "https://hypremium-staging.herokuapp.com",
+    "stripeKey": "sk_test_IMoy4KJDiXERdYFL5GHtPMV4",
+    "publishableKey": "pk_test_49AyuPfcYMmPpymIhiPuhPSX",
+    "merchantId": "merchant.com.hypremium",
+    "codePushKey": ""
+  },
+  "production": {
+    "apiServer": "https://app.hypremium.com",
+    "stripeKey": "sk_test_IMoy4KJDiXERdYFL5GHtPMV4",
+    "publishableKey": "pk_live_hqt5IMC2qHy8YfHQ2Rwj98oa",
+    "merchantId": "merchant.com.hypremium",
+    "codePushKey": ""
+  }
+}

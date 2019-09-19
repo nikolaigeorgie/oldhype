@@ -1,0 +1,43 @@
+.InfoCardModal .InputTextFieldDark {
+  display: inline-block;
+  margin: 0 1em 0 0;
+}
+
+#ppm-product-name > input {
+  width: 20em;
+  margin-bottom: 1em;
+}
+
+#ppm-sku {
+  margin-right: 0;
+}
+
+#ppm-sku > input {
+  width: 15em;
+}
+
+#ppm-category-container {
+  margin-top: 1em;
+}
+
+#ppm-category-container > * {
+  display: inline-block;
+}
+
+#ppm-ddmenu {
+  margin-right: 1em;
+  vertical-align: top;
+}
+
+#ppm-button-container {
+  margin: 2em 0 0 0;
+  text-align: right;
+}
+
+#ppm-button-container > .DarkButton {
+  width: 6em
+}
+
+#ppm-cancel-button {
+  margin-right: 1em;
+}

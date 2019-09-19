@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "react-native-blur": "^3.2.2",
+    "react-native-keyboard-spacer": "^0.3.1"
+  }
+}

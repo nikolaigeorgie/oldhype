@@ -1,0 +1,57 @@
+.InputTextFieldLight {
+  display: block;
+  padding: 0.2em 0;
+  
+  border: none;
+  border-bottom: 0.105em solid #9B9B9B;
+  background-color: transparent;
+  color: #fff;
+  font-family: Avenir-Light;
+  font-size: 14;
+}
+
+.itf-container {
+  position: relative;
+}
+
+.itf-placeholder {
+  transition: bottom 250ms 0ms, font-size 250ms 0ms;
+
+  position: absolute;
+  text-align: left;
+  bottom: -10px;
+  font-size: 14px;
+  color: #fff;
+  font-family: Avenir-Light;
+}
+
+.itf-active-transition {
+  bottom: 1.8em;
+  font-size: 10px;
+}
+
+.itf-errorMessage {
+  position: absolute;
+  left: 0;
+  bottom: -4.5em;
+  color: red;
+  text-align: left;
+  font-size: 10;
+  font-family: Avenir-Light;
+  width: 16em;
+}
+
+.itf-container input::placeholder {
+  color: #fff;
+}
+
+.itf-container input:-webkit-autofill {
+  -webkit-text-fill-color: #fff !important;
+}
+
+.itf-container input:-webkit-autofill,
+.itf-container input:-webkit-autofill:hover,
+.itf-container input:-webkit-autofill:focus,
+.itf-container input:-webkit-autofill:active {
+    transition: background-color 5000s ease-in-out 0s;
+}

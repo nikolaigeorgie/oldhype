@@ -1,0 +1,11 @@
+.ListingTable .react-grid-Row > .react-grid-Cell:nth-child(2):hover {
+  filter: brightness(90%) !important;
+}
+
+.ListingTable {
+  width: 100%;
+}
+
+.ListingTable .react-grid-Container {
+  width: 100% !important;
+}
